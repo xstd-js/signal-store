@@ -1,6 +1,6 @@
 {
   "name": "@xstd/signal-store",
-  "version": "0.0.1",
+  "version": "1.0.0",
   "type": "module",
   "description": "A minimal state container on top of signals",
   "keywords": [],
