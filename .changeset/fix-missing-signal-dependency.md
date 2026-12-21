@@ -1,5 +1,7 @@
 ---
 '@xstd/signal-store': major
+_:
+  pr: 1
 ---
 
 🎉 First stable release of `@xstd/signal-store` — a minimal state container on top of [@xstd/signal](https://www.npmjs.com/package/@xstd/signal).
