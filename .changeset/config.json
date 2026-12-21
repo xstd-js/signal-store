@@ -2,7 +2,7 @@
   "$schema": "https://unpkg.com/@changesets/config@4.1.0/schema.json",
   "changelog": [
     "@changesets/changelog-github",
-    { "repo": "{{repo}}", "template": "\n\n- {summary} {ref}" }
+    { "repo": "xstd-js/signal-store", "template": "\n\n- {summary} {ref}" }
   ],
   "commit": false,
   "format": false,
