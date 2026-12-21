@@ -2,7 +2,7 @@
   "name": "@xstd/signal-store",
   "version": "0.0.1",
   "type": "module",
-  "description": "A simple signal store",
+  "description": "A minimal state container on top of signals",
   "keywords": [],
   "author": "Valentin Richard",
   "license": "MIT",
@@ -48,5 +48,8 @@
   "fabrique": {
     "version": "2.1.5",
     "type": "lib"
+  },
+  "dependencies": {
+    "@xstd/signal": "^1.2.1"
   }
 }

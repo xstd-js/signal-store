@@ -1061,6 +1061,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@xstd/equal-function@npm:^1.0.0":
+  version: 1.0.0
+  resolution: "@xstd/equal-function@npm:1.0.0"
+  checksum: 10c0/620540257cb328aba8c9142a6b68e2d02585e3140ac09ad9f770553aed3e6f45a91a754560e987dc316187569e82702040d55e61caeb6dfb91612b99bab58563
+  languageName: node
+  linkType: hard
+
 "@xstd/signal-store@workspace:.":
   version: 0.0.0-use.local
   resolution: "@xstd/signal-store@workspace:."
@@ -1070,6 +1077,7 @@ __metadata:
     "@types/node": "npm:^26.6.11"
     "@typescript/native": "npm:typescript@^7.0.2"
     "@vitest/coverage-istanbul": "npm:^5.1.2"
+    "@xstd/signal": "npm:^1.2.1"
     fabrique: "npm:2.1.5"
     prettier: "npm:^3.10.2"
     prettier-plugin-organize-imports: "npm:^4.3.0"
@@ -1079,10 +1087,35 @@ __metadata:
   languageName: unknown
   linkType: soft
 
+"@xstd/signal@npm:^1.2.1":
+  version: 1.2.1
+  resolution: "@xstd/signal@npm:1.2.1"
+  dependencies:
+    "@xstd/equal-function": "npm:^1.0.0"
+    "@xstd/undo-function": "npm:^1.0.0"
+    alien-signals: "npm:^3.2.1"
+  checksum: 10c0/142dd4476a342f09a972d2250b108459a3e23ee1a3f1cba9debe5567e09f17e6d5eb295e7523beb24717031bb63d3363c3278f411b10a3c6e27f38cff626b0d3
+  languageName: node
+  linkType: hard
+
+"@xstd/undo-function@npm:^1.0.0":
+  version: 1.0.0
+  resolution: "@xstd/undo-function@npm:1.0.0"
+  checksum: 10c0/a6ea47c75188b004330de92415e938982ea7ee9095dddc91916fd917dfe199ed3562c1a4fe052e0ae5977a5409d84b8eaab8cb7957bdae1e8507dce3a038843a
+  languageName: node
+  linkType: hard
+
 "abbrev@npm:^5.0.0":
   version: 5.0.0
   resolution: "abbrev@npm:5.0.0"
   checksum: 10c0/8e88f5c798ea4562d28c5a3e9ad69e3879890bc5d695d8f2dffb8609be4c890aacc8f80ef4553fdd2c6a62d70c2ce8bc57b38074e383beb7487bdafa9ed42ea5
+  languageName: node
+  linkType: hard
+
+"alien-signals@npm:^3.2.1":
+  version: 3.2.1
+  resolution: "alien-signals@npm:3.2.1"
+  checksum: 10c0/4c4064faa208126177224d1ed6a2310687d452dec0771994e276d9af4c72e853fcb969ae4a7fcd034b1d1b9accb9500f4941178326eeea1cb8f64ec612853ef8
   languageName: node
   linkType: hard
 
